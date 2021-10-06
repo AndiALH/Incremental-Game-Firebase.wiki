@@ -1,1 +1,6 @@
-Welcome to the Incremental-Game-Firebase wiki!
+## **Technical Design Document**
+
+***
+
+# **DILo Incremental Game**
+
