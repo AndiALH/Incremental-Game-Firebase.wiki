@@ -1,7 +1,7 @@
 ## Table of Contents
 
 - [Content version history](https://github.com/AndiALH/Incremental-Game-Firebase/wiki/(1)-Content-version-history-page#content-version-history)
-- [Table of Contents]()
+- [Table of Contents](https://github.com/AndiALH/Incremental-Game-Firebase/wiki/(2)-Table-of-Contents-page#table-of-contents)
 - [1 Introduction]()
     - [1.1 Purpose & Objective]()
     - [1.2 Project Scope]()
