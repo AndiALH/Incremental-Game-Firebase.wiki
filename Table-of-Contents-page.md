@@ -1,1 +1,33 @@
-a
+## Table of Contents
+
+- Content version history	2
+- Table of Contents 3
+- 1 Introduction	4
+- 1.1 Purpose & Objective	4
+- 1.2 Project Scope	4
+- 2 Technical Overview	5
+- 2.1 Target System Requirements	5
+- 2.2 Tools Used	5
+- 2.3 Engines & Middleware	5
+- 2.4 File Format	5
+- 2.5 Technical Code	5
+- 2.5.1 Technical specification	5
+- 3 Technical Feature	6
+- 3.1 Tap untuk mendapatkan gold	6
+- 3.1.1 Implementation	6
+- 3.2 Passive Income berupa sejumlah gold per detik	6
+- 3.2.1 Implementation	6
+- 3.3 Meng-unlock dan menaikkan level setiap resources	6
+- 3.3.1 Implementation	6
+- 3.4 Local storage dan Cloud storage	7
+- 3.4.1 Implementation	7
+- 4 Technical Design	8
+- 4.1 Class Diagram	8
+- 4.2 Activity Diagram	9
+- 5 Administrative Data	10
+- 5.1 Firebase Storage	10
+- 6 Reusable Codes	11
+- 6.1 Load and Save Progress module	11
+- 6.1.1 Description	11
+- 6.1.2 How to Use	11
+- 7 Other Notes	12
