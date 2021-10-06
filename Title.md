@@ -1,7 +1,7 @@
-# **Technical Design Document**
+## **Technical Design Document**
 
 
 
 
-## **DILo Incremental Game**
+# **DILo Incremental Game**
 
