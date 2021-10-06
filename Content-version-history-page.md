@@ -1,4 +1,4 @@
-# Content version history
+## Content version history
 
 | Time      | Version |      Author     |                 Changes                 |
 | --------- | ------- | --------------- | --------------------------------------- |
